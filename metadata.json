@@ -1,0 +1,6 @@
+{
+  "name": "Parkour 3D Infinito",
+  "description": "Jogo de corrida estilo Subway Surfers em 3D com trilhos de trem, vagões, rampas, mochila jato, prancha de skate e biomas contínuos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
